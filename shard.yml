@@ -1,0 +1,9 @@
+name: saascity
+version: 0.1.0
+authors:
+  - SaaSCity <outreach@saascity.io>
+description: |
+  Crystal client and technical SEO launch-readiness utilities for SaaSCity (https://saascity.io) — keyless MCP server, robots.txt AI-crawler checks, and 2,400+ launch directory benchmarks.
+homepage: https://saascity.io
+license: MIT
+crystal: ">= 1.0.0"
